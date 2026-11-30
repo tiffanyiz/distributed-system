@@ -1,0 +1,14 @@
+timestamp_iso,node_id,protocol,t_send_ms,payload_bytes,suhu,sequence_no,event,detail
+2026-10-15T04:11:21.376000+00:00,sensor01,rest,1792037481376,74,31.39,1,attempt,
+2026-10-15T04:11:21.376000+00:00,sensor01,rest,1792037481376,74,31.39,1,error,"HTTPConnectionPool(host='10.201.73.216', port=5151): Max retries exceeded with url: /suhu (Caused by ConnectTimeoutError(<HTTPConnection(host='10.201.73.216', port=5151) at 0x179fca3c2f0>, 'Connection to 10.201.73.216 timed out. (connect timeout=2)'))"
+2026-10-15T04:11:23.382000+00:00,sensor01,rest,1792037483382,74,25.25,2,attempt,
+2026-10-15T04:11:23.382000+00:00,sensor01,rest,1792037483382,74,25.25,2,error,"HTTPConnectionPool(host='10.201.73.216', port=5151): Max retries exceeded with url: /suhu (Caused by ConnectTimeoutError(<HTTPConnection(host='10.201.73.216', port=5151) at 0x179fc996c10>, 'Connection to 10.201.73.216 timed out. (connect timeout=2)'))"
+2026-10-15T04:11:25.402000+00:00,sensor01,rest,1792037485402,74,27.75,3,attempt,
+2026-10-15T04:11:25.402000+00:00,sensor01,rest,1792037485402,74,27.75,3,error,"HTTPConnectionPool(host='10.201.73.216', port=5151): Max retries exceeded with url: /suhu (Caused by ConnectTimeoutError(<HTTPConnection(host='10.201.73.216', port=5151) at 0x179fc996fd0>, 'Connection to 10.201.73.216 timed out. (connect timeout=2)'))"
+2026-10-15T04:11:27.413000+00:00,sensor01,rest,1792037487413,74,27.23,4,attempt,
+2026-10-15T04:11:27.413000+00:00,sensor01,rest,1792037487413,74,27.23,4,error,"HTTPConnectionPool(host='10.201.73.216', port=5151): Max retries exceeded with url: /suhu (Caused by ConnectTimeoutError(<HTTPConnection(host='10.201.73.216', port=5151) at 0x179fc993a80>, 'Connection to 10.201.73.216 timed out. (connect timeout=2)'))"
+2026-10-15T04:11:29.429000+00:00,sensor01,rest,1792037489429,74,32.36,5,attempt,
+2026-10-15T04:11:29.429000+00:00,sensor01,rest,1792037489429,74,32.36,5,error,"HTTPConnectionPool(host='10.201.73.216', port=5151): Max retries exceeded with url: /suhu (Caused by ConnectTimeoutError(<HTTPConnection(host='10.201.73.216', port=5151) at 0x179fc993e10>, 'Connection to 10.201.73.216 timed out. (connect timeout=2)'))"
+2026-10-15T04:11:31.444000+00:00,sensor01,rest,1792037491444,74,31.77,6,attempt,
+2026-10-15T04:11:31.444000+00:00,sensor01,rest,1792037491444,74,31.77,6,error,"HTTPConnectionPool(host='10.201.73.216', port=5151): Max retries exceeded with url: /suhu (Caused by ConnectTimeoutError(<HTTPConnection(host='10.201.73.216', port=5151) at 0x179fc9d17f0>, 'Connection to 10.201.73.216 timed out. (connect timeout=2)'))"
+2026-10-15T04:11:33.451000+00:00,sensor01,rest,1792037493451,74,33.92,7,attempt,
