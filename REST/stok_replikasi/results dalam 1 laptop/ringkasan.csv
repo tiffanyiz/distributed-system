@@ -1,0 +1,3 @@
+waktu,skenario,label,mode,delay_s,netdelay_s,stok_awal,percobaan,berhasil,stok_habis,gagal,oversell,hilang,tak_dikonfirmasi,konsisten,stok_akhir,lat_mean_ms,lat_p50_ms,lat_p95_ms,lat_primary_ms,lat_nonprimary_ms,stale_persen,konvergen_mean_ms,konvergen_p95_ms,detail_csv
+2026-11-30T11:16:21,rush,,async,2.0,0.0,20,40,29,11,0,9,0,0,True,A=-9 B=-9,14.33,14.92,28.8,13.79,14.9,,2035.26,2076.49,rush_async_20261130_111621_502.csv
+2026-11-30T11:30:16,rush,,sync,0.0,0.0,20,40,20,20,0,0,0,0,True,A=0 B=0,28.0,27.22,45.19,24.76,31.24,,27.7,51.42,rush_sync_20261130_113016_475.csv

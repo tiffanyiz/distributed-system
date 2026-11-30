@@ -1,0 +1,3 @@
+waktu,t_ms,run_id,event,op_id,detail
+2026-11-30T14:18:59.480,1796023139480,f9d2f8f4,kirim_gagal,,"ke=C, diulang terus"
+2026-11-30T14:18:59.496,1796023139496,f9d2f8f4,kirim_gagal,,"ke=B, diulang terus"

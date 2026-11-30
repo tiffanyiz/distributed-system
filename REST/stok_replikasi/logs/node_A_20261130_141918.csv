@@ -1,0 +1,2 @@
+waktu,t_ms,run_id,event,op_id,detail
+2026-11-30T14:19:29.980,1796023169980,e74f4553,reset,,"{""run_id"": ""e74f4553"", ""mode"": ""sync"", ""initial_stock"": 40, ""repl_delay"": 0.0, ""net_delay"": 0.0, ""repl_timeout"": 2.0}"
